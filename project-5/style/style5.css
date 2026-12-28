@@ -1,0 +1,236 @@
+*,
+*::after,
+*::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+:root{
+    --color_c90000:#C90000;
+    --color_7d7c7c:#7D7C7C;
+    --color_504F4F:#504F4F;
+    --color_323232:#323232;
+    --color_FFC300:#FFC300;
+    --color_FFF6A3:#FFF6A3;
+    --color_E3E3E3:#E3E3E3;
+    --color_F1F1F1:#F1F1F1;
+    --color_fff: #fff;
+}
+
+/* font of project */
+
+@font-face{
+    font-family: poppins;
+    font-style: normal;
+    font-weight: 900;
+    src: url("./fonts-2/poppins/poppins-bold-webfont.woff") format("woff");
+}
+@font-face{
+    font-family: poppins;
+    font-style: normal;
+    font-weight: 700;
+    src: url("./fonts-2/poppins/poppins-bold-webfont.woff") format("woff");
+}
+@font-face{
+    font-family: poppins;
+    font-style: normal;
+    font-weight: 600;
+    src: url("./fonts-2/poppins/poppins-semibold-webfont.woff") format("woff");
+}
+@font-face{
+    font-family: poppins;
+    font-style: normal;
+    font-weight: 500;
+    src: url("./fonts-2/poppins/poppins-medium-webfont.woff") format("woff");
+}
+@font-face{
+    font-family: poppins;
+    font-style: normal;
+    font-weight: 300;
+    src: url("./fonts-2/poppins/poppins-light-webfont.woff") format("woff");
+}
+
+body{
+    font-family: poppins;
+}
+/* header */
+
+/* header top */
+.container-header{
+    max-width: 1250px;
+    margin: 30px auto;
+    padding: 0 30px;
+}
+.section-header-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu-left-site{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 100px;
+}
+.ul-header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+.link-menu-header{
+    text-decoration: none;
+    color: var(--color_7d7c7c);
+    font-weight: 400;
+}
+.link1{
+    color: var(--color_c90000);
+    font-weight: 600;
+}
+.sign-btn{
+    outline: none;
+    border: 1px solid var(--color_c90000);
+    border-radius: 100px;
+    padding: 10px;
+    width: 90px;
+    color: var(--color_c90000);
+    cursor: pointer;
+    background-color: var(--color_fff);
+    font-weight: 500;
+}
+.log-btn{
+    outline: none;
+    border: 1px solid var(--color_c90000);
+    border-radius: 100px;
+    padding: 10px;
+    width: 90px;
+    color: var(--color_fff);
+    background-color: #C90000;
+    cursor: pointer;
+    font-weight: 500;
+}
+.icone-menu{
+    display: none;
+}
+.icone-times{
+    display: none;
+}
+
+/* header bottom */
+
+.section-header-bottom{
+    max-width: 1250px;
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: space-between;
+    align-items: center;
+}
+.bin-btn-header{
+    width: 18px;
+}
+.right-header{
+    width: 50%;
+    position: relative;
+}
+.imge1{
+    width: 500px;
+    object-fit: cover;
+}
+.delivery{
+    position: absolute;
+    left: -50px;
+    top: 0;
+    width: 110px;
+    border-radius: 30px 30px 0px 30px;
+    background-color: var(--color_E3E3E3);
+    padding: 8px;
+}
+.time{
+    width: 20px;
+}
+.delivery-text{
+    color: var(--color_504F4F);
+}
+.minets{
+    color: var(--color_7d7c7c);
+}
+
+/* left header */
+
+.left-header{
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.title-header{
+    color: var(--color_c90000);
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+.text-order{
+    color: var(--color_504F4F);
+    font-weight: 400;
+    margin-bottom: 20px;
+    font-size: 18px;
+}
+.total-order{
+    margin-top: 20px;
+    color: var(--color_504F4F);
+    font-weight: 400;
+}
+.price-order{
+    color: var(--color_323232);
+    font-weight: 600;
+
+}
+.btn-header-bottom{
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.value-number{
+    width: 110px;
+    height: 30px;
+    outline: none;
+    border: none;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 50px;
+    background-color: var(--color_fff);
+    box-shadow: 1px 1px 5px #000;
+}
+.plus-btn{
+    width: 15px;
+    cursor: pointer;
+}
+.mines-btn{
+    width: 15px;
+    cursor: pointer;
+}
+.number-order-value{
+    width: 15px;
+    color: var(--color_FFC300);
+    border-right: 1px solid var(--color_7d7c7c) ;
+    border-left: 1px solid var(--color_7d7c7c) ;
+    padding: 0 21px;
+}
+.order-btn{
+    width: 150px;
+    height: 45px;
+    outline: none;
+    border: none;
+    border-radius: 50px;
+    box-shadow: 0px 1px 6px #000;
+    background-color: var(--color_FFC300);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
