@@ -1,0 +1,212 @@
+
+
+@media (max-width: 1200px){
+    .header-container{
+        width: 800px;
+        margin-top: 30px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+    .header-top{
+        width: inherit;
+    }
+}
+@media (max-width: 920px){
+    .header-container{
+        width: 750px;
+        margin-top: 30px;
+        margin-right: auto;
+        margin-left: auto;
+    }
+    .nav-menu{
+        gap: 20px;
+    }
+    .header-top{
+        width: inherit;
+    }
+    .button-header-top{
+        width: 85px;
+    }
+    .ul-header{
+        width: 360px;
+        font-size: 12px;
+    }
+}
+@media (max-width: 790px){
+    .header-container{
+        width: 560px;
+    }
+    .nav-menu{
+        width: inherit;
+        justify-content: space-between;
+        gap: 20px;
+    }
+    .ul-header{
+        position: fixed;
+        top: 0;
+        left: -350px;
+        bottom: 0;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+        background-color: #8f24f200;
+        width: 300px;
+        padding: 35px;
+        border-radius: 10px;
+        backdrop-filter: blur(15px);
+        box-shadow: 5px 6px 20px #000000ad;
+        font-size: 20px;
+        z-index: 2;
+        background-image: linear-gradient(43deg, #2b00fcc9, #31ff0b73);
+    }   
+    li{
+        transition: all 260ms ease-in;
+    }
+    li:hover{
+        transform: translateX(10px);
+    }
+    .header__icone{
+        display: block;
+        width: 30px;
+        cursor: pointer;
+    }
+    .link-list::before{
+        position: absolute;
+        border-radius: 3px;
+        left: -25px;
+        top: 10px;
+        content: "";
+        width: 20px;
+        height: 5px;
+        background-image: linear-gradient(43deg, #2b00fcc9, #27fa00);
+        opacity: 0;
+        transition: all 300ms ease-in;
+    }
+    .link-list:hover{
+        transform: translateX(20px);
+    }
+    .link-list:hover::before{
+        opacity: 1;
+    }
+    .button-header-top{
+        display: none;
+    }
+    .header-bottom{
+        flex-direction: column-reverse;
+    }
+    .header-wrapper{
+        width: 100%;
+    }
+    .nav-header-bottom{
+        width: 100%;
+        padding: 30px;
+    }
+    .container-box-coment{
+        width: 550px;
+        flex-wrap: wrap;
+    }
+    .box-coment{
+        width: inherit;
+    }
+    .container-footer{
+        max-width: 600px;
+    }
+    .footer-bottom{
+        max-width: 600px;
+
+    }
+}
+@media (max-width: 590px){
+    .header-container{
+        width: 400px;
+    }
+    .nav-menu{
+        width: inherit;
+        justify-content: space-between;
+    }
+    .ul-header{
+        left: -300px;
+        width: 200px;
+    }
+    .mainConteiner-text{
+        flex-wrap: wrap;
+        gap: 25px;
+    }
+    .image-main-header-container{
+        width: 400px;
+        margin: 0 auto;
+    }
+    .image-main-header{
+        width: inherit;
+    }
+    .container-box-coment{
+        flex-wrap: wrap;
+        max-width: 400px;
+    }
+    .image-main-wrapper{
+        flex-wrap: wrap;
+    }
+    .container-footer{
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+    }
+    .footer-bottom{
+        padding: 10px;
+        margin: 10px;
+    }
+}
+@media (max-width: 450px){
+    .header-container{
+        width: 360px;
+    }
+    .header-top{
+        max-width: 300px;
+        margin: 0 auto;
+    }
+    .header-bottom{
+        width: 350px;
+        margin: 50px auto;
+    }
+    .header-wrapper{
+        padding: 10px;
+    }
+    .image-wrapper{
+        padding: 10px;
+    }
+    .mainConteiner-text{
+        width: 85%;
+        margin: 0 auto;
+    }
+    .image-main-header-container{
+        width: 350px;
+    }
+    .main-header-container{
+        margin: 0 auto;
+        width: 390px;
+    }
+    .title-header-bottom{
+        font-size: 20px;
+        margin: 15px auto;
+    }
+    .mainConteiner-text{
+        margin: 20px auto;
+        font-size: 16px;
+    }
+    .main-body-container{
+        width: 380px;
+    }
+    .container-box-coment{
+        width: 380px;
+    }
+    .footer-bottom{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 5px;
+    }
+    .footer-bottom span{
+        font-size: 10px;
+    }
+}
