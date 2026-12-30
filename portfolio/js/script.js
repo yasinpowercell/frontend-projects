@@ -22,3 +22,19 @@ $.body.addEventListener("keyup" , function(event){
         ulItemElem.classList.remove("active")
     }
 })
+
+$.addEventListener("click", function(event){
+
+    if(
+        ulItemElem.classList.contains("active") &&
+        !ulItemElem.contains(event.target) &&
+        !iconMenuElem.contains(event.target)
+    ){
+
+        iconMenuElem.classList.remove("hide")
+        closeIconElem.classList.remove("show")
+        ulItemElem.classList.remove("active")
+
+    }
+
+})

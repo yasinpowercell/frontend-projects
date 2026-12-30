@@ -23,3 +23,19 @@ $.body.addEventListener("keyup" ,function(event){
         ulElem.classList.remove("active")
     }
 })
+
+$.addEventListener("click", function(event){
+
+    if(
+        ulElem.classList.contains("active") &&
+        !ulElem.contains(event.target) &&
+        !iconeMenuElem.contains(event.target)
+    ){
+
+        iconeMenuElem.classList.remove("hide")
+        iconeCloseElem.classList.remove("show")
+        ulElem.classList.remove("active")
+
+    }
+
+})
