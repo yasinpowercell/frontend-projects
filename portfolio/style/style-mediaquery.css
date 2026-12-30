@@ -90,6 +90,20 @@
         line-height: 20px;
         font-size: 1rem;
     }
+
+
+    /*    About Me     */
+
+    .main-AboutMe{
+        flex-direction: column;
+    }
+    .yasin-img2{
+        width: 50%;
+        height: 400px;
+    }
+    .section-header-bottom{
+        width: 90%;
+    }
 }
 @media (max-width: 580px){
     .header{
@@ -101,6 +115,18 @@
     }
     .left-section{
         width: 90%;
+    }
+    /*    About Me     */
+    
+    .main-AboutMe{
+        flex-direction: column;
+    }
+    .yasin-img2{
+        width: 60%;
+        height: 350px;
+    }
+    .section-header-bottom{
+        width: 80%;
     }
 }
 @media (max-width: 390px){
